@@ -41,7 +41,7 @@ export function TopNav() {
               aria-current={isActive ? "page" : undefined}
               className="site-nav-link flex flex-col items-center justify-center text-sm font-medium whitespace-nowrap"
             >
-              <Icon className="site-nav-icon" aria-hidden="true" sx={{ fontSize: 24, flexShrink: 0 }} />
+              <Icon className="site-nav-icon" aria-hidden="true" sx={{ fontSize: 26, flexShrink: 0 }} />
               {link.label}
             </Link>
           );

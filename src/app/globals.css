@@ -401,7 +401,7 @@ body {
 .site-nav nav {
   position: relative;
   isolation: isolate;
-  width: min(100%, 520px);
+  width: min(100%, 440px);
   min-height: 84px;
   justify-content: space-around;
   gap: 2px;
@@ -442,7 +442,7 @@ body {
   border-radius: 999px;
   color: #fff;
   font-family: var(--font-sans);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 600;
   line-height: 1.15;
   text-shadow: 0 1px 3px rgb(0 0 0 / 75%);
@@ -467,7 +467,7 @@ body:has(.site-nav) { padding-bottom: calc(100px + env(safe-area-inset-bottom));
   }
 
   .site-nav-link {
-    font-size: 12px;
+    font-size: 13px;
   }
 
   .desktop-home-copy,
