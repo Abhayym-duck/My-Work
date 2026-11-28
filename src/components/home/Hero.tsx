@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Truck, ShoppingCart, PanelsTopLeft, Component } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { siteConfig } from "@/data/site";
 import { ScreenFolders } from "@/components/home/ScreenFolders";
 
@@ -31,6 +31,7 @@ export function Hero() {
         {subheader}
       </p>
 
+      {/* Temporarily removed from the mobile homepage.
       <section id="mobile-projects" className="mobile-home-projects" aria-labelledby="mobile-projects-title">
         <h2 id="mobile-projects-title">Projects</h2>
         <ul className="mobile-projects-track" aria-label="Projects — swipe to explore">
@@ -52,6 +53,7 @@ export function Hero() {
           ))}
         </ul>
       </section>
+      */}
       <div className="home-monitor mt-16 w-full max-w-[1600px] px-6 sm:px-[120px]">
         <div className="relative aspect-square w-full">
           <Image
