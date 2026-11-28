@@ -393,43 +393,61 @@ body {
   display: none;
 }
 
-.site-nav-icon { color: var(--color-muted-foreground); }
-.site-nav-link[aria-current="page"] .site-nav-icon { color: #f00; }
+.site-nav {
+  padding: 0 16px calc(16px + env(safe-area-inset-bottom));
+  pointer-events: none;
+}
+
+.site-nav nav {
+  width: min(100%, 560px);
+  min-height: 76px;
+  justify-content: space-around;
+  gap: 4px;
+  padding: 7px;
+  border: 1px solid rgb(255 255 255 / 42%);
+  border-radius: 999px;
+  background: rgb(25 31 28 / 90%);
+  box-shadow: 0 8px 28px rgb(0 0 0 / 24%), inset 0 1px 1px rgb(255 255 255 / 35%);
+  -webkit-backdrop-filter: blur(18px) saturate(125%);
+  backdrop-filter: blur(18px) saturate(125%);
+  pointer-events: auto;
+}
+
+.site-nav-link {
+  flex: 1;
+  min-width: 0;
+  min-height: 60px;
+  gap: 3px;
+  padding: 5px 8px;
+  border-radius: 999px;
+  color: #f8faf8;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.15;
+  text-shadow: 0 1px 2px rgb(0 0 0 / 45%);
+  transition: background-color var(--duration-fast) ease, color var(--duration-fast) ease;
+}
+
+.site-nav-icon { color: currentColor; }
+.site-nav-link[aria-current="page"] {
+  background: rgb(255 255 255 / 17%);
+  color: #fff;
+}
+
+body:has(.site-nav) { padding-bottom: calc(100px + env(safe-area-inset-bottom)); }
 
 @media (max-width: 639px) {
   body:has(.home-hero) {
     background: #fff;
   }
 
-  .site-nav {
-    top: 16px;
-    padding: 16px 12px 0;
-    font-family: var(--font-sans);
-  }
-
   .site-nav nav {
     width: 100%;
-    max-width: 390px;
-    justify-content: space-between;
-    gap: 0;
-    padding: 4px;
-    background: rgb(255 255 255 / 96%);
-    box-shadow: none;
   }
 
   .site-nav-link {
-    gap: 4px;
-    min-height: 38px;
-    padding: 0 8px;
-    font-size: 13px;
-    font-weight: 400;
-    border: 1px solid transparent;
-    border-radius: 999px;
-  }
-
-  .site-nav-link[aria-current="page"] {
-    background: #fffafa;
-    border-color: #ffe7e7;
+    font-size: 12px;
   }
 
   .desktop-home-copy,
@@ -563,13 +581,5 @@ body {
   .home-monitor {
     margin-top: 8px;
     padding: 0;
-  }
-}
-
-@media (max-width: 374px) {
-  .site-nav-link {
-    padding-inline: 5px;
-    gap: 3px;
-    font-size: 12px;
   }
 }

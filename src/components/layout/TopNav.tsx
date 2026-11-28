@@ -6,18 +6,25 @@ import HomeOutlined from "@mui/icons-material/HomeOutlined";
 import WorkOutline from "@mui/icons-material/WorkOutlined";
 import PersonOutline from "@mui/icons-material/PersonOutlined";
 import DescriptionOutlined from "@mui/icons-material/DescriptionOutlined";
+import BuildOutlined from "@mui/icons-material/BuildOutlined";
 import { siteConfig } from "@/data/site";
 
-const navIcons = { Home: HomeOutlined, Projects: WorkOutline, About: PersonOutline, Resume: DescriptionOutlined };
+const navIcons = {
+  Home: HomeOutlined,
+  Projects: WorkOutline,
+  About: PersonOutline,
+  Resume: DescriptionOutlined,
+  Workshop: BuildOutlined,
+};
 
 export function TopNav() {
   const pathname = usePathname();
 
   return (
-    <div className="site-nav font-jb sticky top-6 z-(--z-header) flex justify-center px-4">
+    <div className="site-nav font-jb fixed inset-x-0 bottom-0 z-(--z-header) flex justify-center px-4">
       <nav
         aria-label="Primary"
-        className="flex items-center gap-8 rounded-(--radius-full) border border-[#f3f3f3] bg-[#fcfafa] px-5 py-3.5 shadow-[0px_4px_2px_rgba(0,0,0,0.04)]"
+        className="flex items-center rounded-(--radius-full)"
       >
         {siteConfig.navLinks.map((link) => {
           const isActive =
@@ -32,8 +39,7 @@ export function TopNav() {
               href={link.href}
               {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
               aria-current={isActive ? "page" : undefined}
-              className="site-nav-link flex items-center gap-2 text-sm font-medium whitespace-nowrap"
-              style={{ color: isActive ? "var(--color-foreground)" : "var(--color-muted-foreground)" }}
+              className="site-nav-link flex flex-col items-center justify-center text-sm font-medium whitespace-nowrap"
             >
               <Icon className="site-nav-icon" aria-hidden="true" sx={{ fontSize: 18, flexShrink: 0 }} />
               {link.label}
