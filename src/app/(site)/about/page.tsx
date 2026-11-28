@@ -1,3 +1,4 @@
+/* Temporarily hidden About page implementation.
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -57,4 +58,20 @@ export default function AboutPage() {
 
     </div>
   );
+}
+
+*/
+import type { Metadata } from "next";
+import { buildMetadata } from "@/lib/seo";
+import { siteConfig } from "@/data/site";
+
+export const metadata: Metadata = buildMetadata({
+  title: "About",
+  description: "This page is temporarily hidden.",
+  path: "/about",
+  noIndex: true,
+});
+
+export default function AboutPage() {
+  return null;
 }

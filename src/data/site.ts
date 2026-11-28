@@ -35,7 +35,7 @@ export const siteConfig = {
   navLinks: [
     { label: "Home", href: "/" },
     { label: "Projects", href: "/work" },
-    { label: "About", href: "/about" },
+    // { label: "About", href: "/about" }, // Temporarily hidden from the live navigation.
     { label: "Resume", href: "/resume" },
     { label: "Workshop", href: "/workshop" },
   ],

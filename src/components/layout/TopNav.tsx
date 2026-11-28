@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import HomeOutlined from "@mui/icons-material/HomeOutlined";
 import WorkOutline from "@mui/icons-material/WorkOutlined";
-import PersonOutline from "@mui/icons-material/PersonOutlined";
+// import PersonOutline from "@mui/icons-material/PersonOutlined"; // About is temporarily hidden.
 import DescriptionOutlined from "@mui/icons-material/DescriptionOutlined";
 import BuildOutlined from "@mui/icons-material/BuildOutlined";
 import { siteConfig } from "@/data/site";
@@ -12,7 +12,7 @@ import { siteConfig } from "@/data/site";
 const navIcons = {
   Home: HomeOutlined,
   Projects: WorkOutline,
-  About: PersonOutline,
+  // About: PersonOutline,
   Resume: DescriptionOutlined,
   Workshop: BuildOutlined,
 };
