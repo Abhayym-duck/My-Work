@@ -2,19 +2,19 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import HomeOutlined from "@mui/icons-material/HomeOutlined";
-import WorkOutline from "@mui/icons-material/WorkOutlined";
+import ChairOutlinedIcon from "@mui/icons-material/ChairOutlined";
+import FolderCopyOutlinedIcon from "@mui/icons-material/FolderCopyOutlined";
 // import PersonOutline from "@mui/icons-material/PersonOutlined"; // About is temporarily hidden.
-import DescriptionOutlined from "@mui/icons-material/DescriptionOutlined";
-import BuildOutlined from "@mui/icons-material/BuildOutlined";
+import AssignmentIndOutlinedIcon from "@mui/icons-material/AssignmentIndOutlined";
+import SportsEsportsOutlinedIcon from "@mui/icons-material/SportsEsportsOutlined";
 import { siteConfig } from "@/data/site";
 
 const navIcons = {
-  Home: HomeOutlined,
-  Projects: WorkOutline,
+  Home: ChairOutlinedIcon,
+  Projects: FolderCopyOutlinedIcon,
   // About: PersonOutline,
-  Resume: DescriptionOutlined,
-  Workshop: BuildOutlined,
+  Resume: AssignmentIndOutlinedIcon,
+  Workshop: SportsEsportsOutlinedIcon,
 };
 
 export function TopNav() {
@@ -41,7 +41,15 @@ export function TopNav() {
               aria-current={isActive ? "page" : undefined}
               className="site-nav-link flex flex-col items-center justify-center text-sm font-medium whitespace-nowrap"
             >
-              <Icon className="site-nav-icon" aria-hidden="true" sx={{ fontSize: 26, flexShrink: 0 }} />
+              <Icon
+                className="site-nav-icon"
+                aria-hidden="true"
+                sx={{
+                  fontSize: "18px",
+                  flexShrink: 0,
+                  "@media (max-width: 639px)": { fontSize: "16px" },
+                }}
+              />
               {link.label}
             </Link>
           );
