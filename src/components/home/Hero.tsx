@@ -13,7 +13,7 @@ export function Hero() {
     );
 
   return (
-    <section className="home-hero font-jb flex flex-col items-center px-6 pt-32 text-center sm:pt-40">
+    <section className="home-hero font-jb flex flex-col items-center px-6 pt-16 text-center">
       <div className="mobile-home-intro">
         <h1>{hero.lines.join(" ")}</h1>
         <p className="font-normal">{subheader}</p>
