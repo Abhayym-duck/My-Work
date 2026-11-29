@@ -22,7 +22,7 @@ export default function WorkshopPage() {
         <div className={styles.phone}>
           <video
             className={styles.video}
-            src="/videos/daily-scout.mp4"
+            src="/videos/demo.mp4"
             autoPlay
             muted
             loop
