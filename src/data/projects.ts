@@ -10,10 +10,10 @@ export const projects: Project[] = [
   {
     slug: "automation-suite",
     title: "Growve CRM",
-    shortDescription: "Modernising a complex CRM workflow into a clearer CRM product experience.",
+    shortDescription: "Redesigning an internal CRM around the way orders actually move.",
     category: "UX Design",
     year: 2025,
-    role: "Product Experience Designer",
+    role: "Product / UI/UX Designer",
     tools: [],
     coverImage: {
       src: "/images/projects/automation-suite/cover.svg",
@@ -22,19 +22,15 @@ export const projects: Project[] = [
       height: 1200,
     },
     galleryImages: [],
-    challenge: "A CRM handling around 1,000+ orders daily had become outdated and difficult to navigate, requiring significant manual effort to track order journeys and manage new orders.",
-    solution: "Redesigned the internal product around the information, states and actions needed across orders, inventory, warehouses, shipping, returns and claims.",
+    challenge: "The existing CRM had been built for a smaller operation. As Growve grew, different order paths and warehouse situations made the workflows harder to operate at scale.",
+    solution: "Structured the CRM around actual order journeys, order states and the actions the warehouse team needed to take next.",
     process: [],
     outcomes: [
       "A more structured operational experience across connected workflows.",
       "Clearer representation of order and shipment journeys, including returns and claims.",
       "Support for international operations and visibility into warehouse inventory with potential for resale.",
     ],
-    metrics: [
-      { value: "20%", label: "Growth in order processing" },
-      { value: "15%", label: "Increase in orders handled" },
-      { value: "25%", label: "Faster delivery to customers" },
-    ],
+    metrics: [],
     seo: {
       title: "Growve CRM - Case Study",
       description: "Redesigning Growve's internal operations platform around orders, warehouses, inventory, returns, claims and international shipping.",
