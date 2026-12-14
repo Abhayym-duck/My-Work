@@ -118,17 +118,7 @@ export function GrowveCaseStudy() {
       <p>The different fulfilment scenarios could be handled through clearer workflows, while reusable patterns kept the overall product consistent as more areas were added.</p>
       <p>The redesign was also intended to reduce the amount of time spent processing orders and make the operation easier to manage as order volume continued to grow.</p>
       <h3 className={s.subheading}>Impact</h3>
-      <p>Because this was an internal operational product, the metrics that matter most are closely tied to efficiency.</p>
-      <p>The key metrics to track after launch would be:</p>
-      <div className={s.metrics}>
-        <p><strong>Order processing time</strong><span>Time taken to complete a standard order workflow.</span></p>
-        <p><strong>Reassignment time</strong><span>Time taken to identify and reassign an order.</span></p>
-        <p><strong>Manual steps per order</strong><span>Number of actions required to complete common fulfilment journeys.</span></p>
-        <p><strong>Exception resolution time</strong><span>Time taken to resolve cancelled or exceptional orders.</span></p>
-        <p><strong>Orders processed per operator</strong><span>A useful measure of whether the redesigned workflows actually helped the team handle more volume.</span></p>
-      </div>
-      <p>For the portfolio, do not present invented numbers as measured company results. If numerical impact is needed, label any figures clearly as <strong>estimated impact</strong> rather than claiming they were formally measured.</p>
-      <p>A reasonable portfolio estimate could be presented as:</p>
+      <p className={s.eyebrow}>Estimated impact</p>
       <div className={s.estimates}>
         <p><strong>~25% faster</strong><span>Estimated reduction in time spent on common order-processing workflows.</span></p>
         <p><strong>~20% fewer steps</strong><span>Estimated reduction in unnecessary actions across high-frequency flows.</span></p>

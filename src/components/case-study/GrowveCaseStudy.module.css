@@ -98,11 +98,7 @@
 .reassign { margin-top: 48px; }
 .reassign .visualFeatured { border-color: #e6e0dd; background: #fbf8f6; }
 .subheading { margin: 24px 0 10px !important; font-size: 19px !important; line-height: 1.35 !important; }
-.metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; margin: 16px 0 24px; border-top: 1px solid #f1f2f4; }
-.metrics p { padding: 12px 0 10px; margin: 0; border-bottom: 1px solid #f1f2f4; }
-.metrics strong, .metrics span, .estimates strong, .estimates span { display: block; }
-.metrics strong { font-size: 13px; }
-.metrics span { margin-top: 4px; color: #737b87; font-size: 11px; line-height: 1.5; }
+.estimates strong, .estimates span { display: block; }
 .estimates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }
 .estimates p { min-height: 120px; padding: 14px 11px; margin: 0; border: 1px solid #f1f2f4; border-radius: 8px; background: #fff; }
 .estimates strong { color: #303747; font-size: 15px; line-height: 1.3; }
@@ -122,6 +118,6 @@
   .visual { padding: 16px; }
   .record { grid-template-columns: 1fr; gap: 12px; }
   .journeyGrid { grid-template-columns: 1fr; }
-  .metrics, .estimates { grid-template-columns: 1fr; }
+  .estimates { grid-template-columns: 1fr; }
   .estimates p { min-height: 0; }
 }
