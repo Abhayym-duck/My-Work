@@ -30,7 +30,6 @@ export function GrowveCaseStudy() {
         <div><dt>My role</dt><dd>Product / UI/UX Designer</dd></div>
         <div><dt>Duration</dt><dd>8 months</dd></div>
         <div><dt>Team</dt><dd>Design, Development, Warehouse &amp; Stakeholders</dd></div>
-        <div><dt>Product</dt><dd>Growve CRM</dd></div>
       </dl>
     </header>
 

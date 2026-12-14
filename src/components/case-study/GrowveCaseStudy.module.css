@@ -46,7 +46,6 @@
   gap: 16px;
   margin: 20px 0 12px;
   padding: 16px 0;
-  border-block: 1px solid #f1f2f4;
 }
 .record dt { color: #687180; font-size: 12px; }
 .record dd { margin: 5px 0 0; font-size: 14px; }
@@ -59,8 +58,7 @@
 .chapterHeader { margin-bottom: 12px; }
 .body { max-width: 100%; }
 .statement {
-  border-left: 2px solid #c2542e;
-  padding: 2px 0 2px 14px;
+  padding: 2px 0;
   margin: 20px 0 12px !important;
   color: #303747;
   font-size: 19px;
