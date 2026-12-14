@@ -105,9 +105,6 @@
 .estimates span { margin-top: 8px; color: #737b87; font-size: 11px; line-height: 1.5; }
 .learned { padding: 16px 0 4px; border-top: 1px solid #f1f2f4; }
 .learned h3 { margin-bottom: 6px; }
-.closing { margin-top: 48px; padding: 32px 0; border-block: 1px solid #f1f2f4; }
-.closing > p { margin-bottom: 8px; color: #687180; font-size: 11px; font-weight: 400; letter-spacing: .04em; }
-.closing h2 { max-width: 100%; font-size: 21px; }
 .end { border-top: 1px solid #f1f2f4; margin-top: 48px; padding: 24px 0 40px; display: flex; justify-content: space-between; font-size: 12px; color: #687180; }
 .page a { color: inherit; text-decoration: none; }
 .page a:hover { color: #303747; text-decoration: underline; }

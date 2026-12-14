@@ -118,7 +118,6 @@ export function GrowveCaseStudy() {
       <p>The different fulfilment scenarios could be handled through clearer workflows, while reusable patterns kept the overall product consistent as more areas were added.</p>
       <p>The redesign was also intended to reduce the amount of time spent processing orders and make the operation easier to manage as order volume continued to grow.</p>
       <h3 className={s.subheading}>Impact</h3>
-      <p className={s.eyebrow}>Estimated impact</p>
       <div className={s.estimates}>
         <p><strong>~25% faster</strong><span>Estimated reduction in time spent on common order-processing workflows.</span></p>
         <p><strong>~20% fewer steps</strong><span>Estimated reduction in unnecessary actions across high-frequency flows.</span></p>
@@ -132,7 +131,6 @@ export function GrowveCaseStudy() {
       <div className={s.learned}><h3>Design and development should move together.</h3><p>With an 8-month timeline, waiting until the end to involve development would have created unnecessary rework. Designing, reviewing and adjusting together made the process much more practical.</p></div>
     </Chapter>
 
-    <footer className={s.closing}><p>FINAL PAGE / CLOSING</p><h2>A CRM redesign built around the people who actually run the operation.</h2></footer>
     <div className={s.end}><Link href="/work">← All work</Link><a href="#top">Back to top ↑</a></div>
   </article>;
 }
