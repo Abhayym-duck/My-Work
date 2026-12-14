@@ -15,7 +15,7 @@ export default function WorkPage() {
   const projects = getAllProjects();
   const banners = [
     { src: "/images/projects/automation-suite/thumbnail.png", alt: "Growve CRM courier partner dashboard displayed on a desktop monitor" },
-    { src: "/images/projects/banners/redfox.png", alt: "RedFox Courier website design" },
+    { src: "/images/projects/redfox-courier/redfox thumbnail.png", alt: "RedFox Courier shipping website displayed on a desktop monitor" },
     { src: "/images/projects/banners/atlantic-ocean.png", alt: "Atlantic Ocean e-commerce website preview" },
     { src: "/images/projects/banners/growve-design-system.png", alt: "Growve Design System guidelines" },
   ];
