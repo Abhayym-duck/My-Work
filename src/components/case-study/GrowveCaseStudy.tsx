@@ -9,9 +9,9 @@ function VisualSpace({ title, description, featured = false }: { title: string; 
   </figure>;
 }
 
-function Chapter({ id, title, children, className = "" }: { id: string; title: string; children: ReactNode; className?: string }) {
+function Chapter({ id, number, title, children, className = "" }: { id: string; number: string; title: string; children: ReactNode; className?: string }) {
   return <section id={id} className={`${s.chapter} ${className}`}>
-    <header className={s.chapterHeader}><h2>{title}</h2></header>
+    <header className={s.chapterHeader}><p className={s.sectionEyebrow}>{number}</p><h2>{title}</h2></header>
     <div className={s.body}>{children}</div>
   </section>;
 }
@@ -34,7 +34,7 @@ export function GrowveCaseStudy() {
       </dl>
     </header>
 
-    <Chapter id="The problem" title="The problem">
+    <Chapter id="The problem" number="01" title="The problem">
       <p>The existing CRM had been built for a smaller operation.</p>
       <p>As Growve grew, the number of orders and the number of situations the warehouse team had to handle grew with it. An order could follow different paths depending on where it was in the fulfilment process, whether it was domestic or international, whether it had been cancelled, and what needed to happen next.</p>
       <p>The problem wasn't simply that the interface needed a visual refresh.</p>
@@ -42,7 +42,7 @@ export function GrowveCaseStudy() {
       <p>Before touching the UI, we needed to understand what was actually happening behind the screens.</p>
     </Chapter>
 
-    <Chapter id="Understanding the existing CRM" title="Understanding the existing CRM">
+    <Chapter id="Understanding the existing CRM" number="02" title="Understanding the existing CRM">
       <p>The first step was to sit with the people who used the system every day.</p>
       <p>I worked with the warehouse team and stakeholders to go through the existing order flows. We walked through how an order moved from one stage to another, what information the team needed at each point, and where they were running into problems.</p>
       <p>This was important because the CRM could look straightforward when viewed screen by screen. Once we followed an actual order through the operation, the complexity became much clearer.</p>
@@ -51,7 +51,7 @@ export function GrowveCaseStudy() {
       <VisualSpace title="Existing order workflow" description="A simplified version of the existing order journey, with the major stages and problem areas highlighted." />
     </Chapter>
 
-    <Chapter id="From one CRM to multiple order journeys" title="From one CRM to multiple order journeys" className={s.journeys}>
+    <Chapter id="From one CRM to multiple order journeys" number="03" title="From one CRM to multiple order journeys" className={s.journeys}>
       <p>One of the biggest things we understood during this process was that there wasn't really one single “order flow”.</p>
       <p>Different orders had different requirements.</p>
       <div className={s.journeyGrid}>
@@ -63,7 +63,7 @@ export function GrowveCaseStudy() {
       <VisualSpace title="Order journey map" description="Domestic, International and MPN Collection as three separate journeys branching from the overall order fulfilment process." featured />
     </Chapter>
 
-    <Chapter id="Planning the redesign" title="Planning the redesign">
+    <Chapter id="Planning the redesign" number="04" title="Planning the redesign">
       <p>Once the journeys and requirements were clearer, we started working through the redesign flow by flow.</p>
       <p>There was one constraint we had to keep in mind from the beginning: <strong>the project had an 8-month delivery timeline.</strong></p>
       <p>That meant we couldn't design the entire product first and hand everything over to development at the end.</p>
@@ -73,7 +73,7 @@ export function GrowveCaseStudy() {
       <p>This allowed us to make decisions early, catch issues before development went too far and keep the design moving towards the actual needs of the operation.</p>
     </Chapter>
 
-    <Chapter id="Designing around the order" title="Designing around the order">
+    <Chapter id="Designing around the order" number="05" title="Designing around the order">
       <p>Once we understood the different journeys, the focus shifted from individual screens to the <strong>state of an order</strong>.</p>
       <p>At any point, the important question was:</p>
       <p className={s.statement}>What state is this order in, and what does the team need to do next?</p>
@@ -83,7 +83,7 @@ export function GrowveCaseStudy() {
       <VisualSpace title="Order states" description="A simple state-based diagram showing how an order moves through different states and how each state leads to the next action." />
     </Chapter>
 
-    <Chapter id="Reassigning an order" title="Reassigning an order" className={s.reassign}>
+    <Chapter id="Reassigning an order" number="06" title="Reassigning an order" className={s.reassign}>
       <p>Reassignment was another important part of the CRM.</p>
       <p>When an order needed to be moved to another person, team or workflow, the action needed to be clear without making the user lose context about the order they were working on.</p>
       <p>The redesign focused on keeping the important order information visible while making the reassignment action easier to understand.</p>
@@ -93,7 +93,7 @@ export function GrowveCaseStudy() {
       <VisualSpace title="Reassign order" description="The redesigned reassignment flow. Ideally show the order context, the reassignment action and the resulting state. If possible, include a before/after comparison." featured />
     </Chapter>
 
-    <Chapter id="Building a consistent system" title="Building a consistent system">
+    <Chapter id="Building a consistent system" number="07" title="Building a consistent system">
       <p>As more flows were designed, another problem became obvious.</p>
       <p>If every workflow was designed independently, the CRM would slowly become a collection of different interfaces.</p>
       <p>So alongside the product screens, I worked on a reusable design system for the product.</p>
@@ -103,7 +103,7 @@ export function GrowveCaseStudy() {
       <VisualSpace title="Design system" description="A clean overview of the core components and patterns used across the CRM." />
     </Chapter>
 
-    <Chapter id="Designing with development" title="Designing with development">
+    <Chapter id="Designing with development" number="08" title="Designing with development">
       <p>The design process didn't happen separately from development.</p>
       <p>Because the project was being delivered iteratively, design and development had to move together.</p>
       <p>Flows were reviewed with the development team and stakeholders as they progressed. Decisions were discussed early, changes were made while the work was still flexible, and the next flows were designed based on what we had already learned.</p>
@@ -111,7 +111,7 @@ export function GrowveCaseStudy() {
       <p>Instead of treating those constraints as something that came at the end of the design process, they became part of the conversation from the beginning.</p>
     </Chapter>
 
-    <Chapter id="The result" title="The result">
+    <Chapter id="The result" number="09" title="The result">
       <p>The redesign gave Growve a CRM that was structured around its actual order operation rather than the limitations of the previous system.</p>
       <p>The biggest improvement was not a single screen or feature.</p>
       <p>It was the way the product was organised around <strong>order journeys, states and actions</strong>.</p>
@@ -136,7 +136,7 @@ export function GrowveCaseStudy() {
       </div>
     </Chapter>
 
-    <Chapter id="What I learned" title="What I learned">
+    <Chapter id="What I learned" number="10" title="What I learned">
       <div className={s.learned}><h3>Start with the operation, not the interface.</h3><p>The most useful part of this project happened before I started designing screens. Sitting with the warehouse team and following real orders made it clear that many of the problems were workflow problems first and UI problems second.</p></div>
       <div className={s.learned}><h3>Design around decisions.</h3><p>The CRM became easier to structure once we started thinking about the state of an order and what needed to happen next, instead of treating every screen as a separate problem.</p></div>
       <div className={s.learned}><h3>Design and development should move together.</h3><p>With an 8-month timeline, waiting until the end to involve development would have created unnecessary rework. Designing, reviewing and adjusting together made the process much more practical.</p></div>
