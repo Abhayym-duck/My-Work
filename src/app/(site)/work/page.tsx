@@ -14,7 +14,7 @@ export const metadata: Metadata = buildMetadata({
 export default function WorkPage() {
   const projects = getAllProjects();
   const banners = [
-    { src: "/images/projects/banners/growve-crm.png", alt: "Growve CRM dashboard design" },
+    { src: "/images/projects/automation-suite/thumbnail.png", alt: "Growve CRM courier partner dashboard displayed on a desktop monitor" },
     { src: "/images/projects/banners/redfox.png", alt: "RedFox Courier website design" },
     { src: "/images/projects/banners/atlantic-ocean.png", alt: "Atlantic Ocean e-commerce website preview" },
     { src: "/images/projects/banners/growve-design-system.png", alt: "Growve Design System guidelines" },
