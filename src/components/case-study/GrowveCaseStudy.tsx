@@ -54,11 +54,6 @@ export function GrowveCaseStudy() {
     <Chapter id="From one CRM to multiple order journeys" number="03" title="From one CRM to multiple order journeys" className={s.journeys}>
       <p>One of the biggest things we understood during this process was that there wasn't really one single “order flow”.</p>
       <p>Different orders had different requirements.</p>
-      <div className={s.journeyGrid}>
-        <section><h3>Domestic</h3><p>When a domestic order was already on its way to the Indian hub and got cancelled, the warehouse team needed a clear way to handle what happened next.</p></section>
-        <section><h3>International</h3><p>International orders followed a different path. Orders that had not yet been shipped to India were processed by the US team, with a PO created as part of the process.</p></section>
-        <section><h3>MPN Collection</h3><p>Cancelled orders could also require the team to check whether the product was still available in sellable condition in the warehouse.</p></section>
-      </div>
       <p>These weren't edge cases that could simply be hidden somewhere in the interface. They were part of the everyday operation.</p>
       <VisualSpace title="Order journey map" description="Domestic, International and MPN Collection as three separate journeys branching from the overall order fulfilment process." featured />
     </Chapter>
@@ -87,6 +82,11 @@ export function GrowveCaseStudy() {
       <p>Reassignment was another important part of the CRM.</p>
       <p>When an order needed to be moved to another person, team or workflow, the action needed to be clear without making the user lose context about the order they were working on.</p>
       <p>The redesign focused on keeping the important order information visible while making the reassignment action easier to understand.</p>
+      <div className={s.journeyGrid}>
+        <section><h3>Domestic</h3><p>When a domestic order was already on its way to the Indian hub and got cancelled, the warehouse team needed a clear way to handle what happened next.</p></section>
+        <section><h3>International</h3><p>International orders followed a different path. Orders that had not yet been shipped to India were processed by the US team, with a PO created as part of the process.</p></section>
+        <section><h3>MPN Collection</h3><p>Cancelled orders could also require the team to check whether the product was still available in sellable condition in the warehouse.</p></section>
+      </div>
       <p>The goal was simple:</p>
       <p className={s.statement}>Make it clear what is being reassigned, where it is going, and what happens after the action.</p>
       <p>Rather than treating reassignment as an isolated action, we designed it as part of the larger order journey.</p>
