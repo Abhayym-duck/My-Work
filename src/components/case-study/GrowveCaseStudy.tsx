@@ -62,10 +62,10 @@ export function GrowveCaseStudy() {
       <p>Different orders had different requirements.</p>
       <p>These weren't edge cases that could simply be hidden somewhere in the interface. They were part of the everyday operation.</p>
       <ProductVisual
-        src="/images/projects/Growve CRM Internal/International SHipment journey.png"
-        alt="Growve CRM international order journey showing the stages from order accepted through arrival at the India hub."
-        width={5760}
-        height={3224}
+        src="/images/projects/automation-suite/Order journey map.png"
+        alt="Growve order journey map showing distinct fulfilment paths branching from the overall order process."
+        width={3550}
+        height={1476}
       />
     </Chapter>
 
@@ -87,10 +87,10 @@ export function GrowveCaseStudy() {
       <p>Instead of making users figure out the next step from a collection of information, the interface needed to make the current state and available action much clearer.</p>
       <p>This approach helped us structure the different workflows without making each one feel completely different.</p>
       <ProductVisual
-        src="/images/projects/Growve CRM Internal/Order Management.png"
-        alt="Growve CRM order management view showing unshipped order states, order information and available actions."
-        width={5760}
-        height={3224}
+        src="/images/projects/automation-suite/Order states.png"
+        alt="Growve order state diagram showing order fulfilment stages and the actions connected to each state."
+        width={2160}
+        height={1380}
       />
     </Chapter>
 
@@ -107,8 +107,8 @@ export function GrowveCaseStudy() {
       <p className={s.statement}>Make it clear what is being reassigned, where it is going, and what happens after the action.</p>
       <p>Rather than treating reassignment as an isolated action, we designed it as part of the larger order journey.</p>
       <ProductVisual
-        src="/images/projects/Growve CRM Internal/Reverse Pickup.png"
-        alt="Growve CRM reverse pickup orders with a reassigned order and reassignment details visible."
+        src="/images/projects/automation-suite/Order Reassignment.png"
+        alt="Growve CRM order reassignment view showing an order list and reassignment controls."
         width={4320}
         height={2418}
       />
