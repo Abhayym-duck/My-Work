@@ -83,6 +83,8 @@
 .visualSurface span { font-size: 12px; text-align: center; }
 .visual figcaption { max-width: 280px; margin-top: 10px; color: #737b87; font-size: 12px; line-height: 1.5; text-align: center; }
 .visualFeatured { border-color: #e9e5e2; background: #fcfaf9; }
+.productImage { width: 100%; margin: 28px 0 32px; }
+.productImage button { overflow: hidden; border-radius: 8px; }
 .journeys { margin-top: 48px; }
 .journeyGrid {
   display: grid;

@@ -1,11 +1,18 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { ZoomableImage } from "./ZoomableImage";
 import s from "./GrowveCaseStudy.module.css";
 
 function VisualSpace({ title, description, featured = false }: { title: string; description: string; featured?: boolean }) {
   return <figure className={`${s.visual} ${featured ? s.visualFeatured : ""}`}>
     <div className={s.visualSurface} aria-hidden="true"><span>{title}</span></div>
     <figcaption>{description}</figcaption>
+  </figure>;
+}
+
+function ProductVisual({ src, alt, width, height }: { src: string; alt: string; width: number; height: number }) {
+  return <figure className={s.productImage}>
+    <ZoomableImage src={src} alt={alt} width={width} height={height} sizes="(max-width: 600px) calc(100vw - 40px), 560px" />
   </figure>;
 }
 
@@ -54,7 +61,12 @@ export function GrowveCaseStudy() {
       <p>One of the biggest things we understood during this process was that there wasn't really one single “order flow”.</p>
       <p>Different orders had different requirements.</p>
       <p>These weren't edge cases that could simply be hidden somewhere in the interface. They were part of the everyday operation.</p>
-      <VisualSpace title="Order journey map" description="Domestic, International and MPN Collection as three separate journeys branching from the overall order fulfilment process." featured />
+      <ProductVisual
+        src="/images/projects/Growve CRM Internal/International SHipment journey.png"
+        alt="Growve CRM international order journey showing the stages from order accepted through arrival at the India hub."
+        width={5760}
+        height={3224}
+      />
     </Chapter>
 
     <Chapter id="Planning the redesign" number="04" title="Planning the redesign">
@@ -74,7 +86,12 @@ export function GrowveCaseStudy() {
       <p>This became an important principle across the CRM.</p>
       <p>Instead of making users figure out the next step from a collection of information, the interface needed to make the current state and available action much clearer.</p>
       <p>This approach helped us structure the different workflows without making each one feel completely different.</p>
-      <VisualSpace title="Order states" description="A simple state-based diagram showing how an order moves through different states and how each state leads to the next action." />
+      <ProductVisual
+        src="/images/projects/Growve CRM Internal/Order Management.png"
+        alt="Growve CRM order management view showing unshipped order states, order information and available actions."
+        width={5760}
+        height={3224}
+      />
     </Chapter>
 
     <Chapter id="Reassigning an order" number="06" title="Reassigning an order" className={s.reassign}>
@@ -89,7 +106,12 @@ export function GrowveCaseStudy() {
       <p>The goal was simple:</p>
       <p className={s.statement}>Make it clear what is being reassigned, where it is going, and what happens after the action.</p>
       <p>Rather than treating reassignment as an isolated action, we designed it as part of the larger order journey.</p>
-      <VisualSpace title="Reassign order" description="The redesigned reassignment flow. Ideally show the order context, the reassignment action and the resulting state. If possible, include a before/after comparison." featured />
+      <ProductVisual
+        src="/images/projects/Growve CRM Internal/Reverse Pickup.png"
+        alt="Growve CRM reverse pickup orders with a reassigned order and reassignment details visible."
+        width={4320}
+        height={2418}
+      />
     </Chapter>
 
     <Chapter id="Building a consistent system" number="07" title="Building a consistent system">
@@ -99,7 +121,12 @@ export function GrowveCaseStudy() {
       <p>The focus wasn't on creating a huge system from day one.</p>
       <p>It was about creating the patterns we actually needed — components, states, typography, spacing and interactions that could be reused across the CRM.</p>
       <p>This made the interface more consistent and also made it easier to move quickly as new flows were designed.</p>
-      <VisualSpace title="Design system" description="A clean overview of the core components and patterns used across the CRM." />
+      <ProductVisual
+        src="/images/projects/Growve CRM Internal/Design System.png"
+        alt="Growve CRM design system showing typography, color palettes and reusable components."
+        width={1399}
+        height={806}
+      />
     </Chapter>
 
     <Chapter id="Designing with development" number="08" title="Designing with development">
