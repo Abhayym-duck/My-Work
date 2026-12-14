@@ -3,13 +3,6 @@ import type { ReactNode } from "react";
 import { ZoomableImage } from "./ZoomableImage";
 import s from "./GrowveCaseStudy.module.css";
 
-function VisualSpace({ title, description, featured = false }: { title: string; description: string; featured?: boolean }) {
-  return <figure className={`${s.visual} ${featured ? s.visualFeatured : ""}`}>
-    <div className={s.visualSurface} aria-hidden="true"><span>{title}</span></div>
-    <figcaption>{description}</figcaption>
-  </figure>;
-}
-
 function ProductVisual({ src, alt, width, height }: { src: string; alt: string; width: number; height: number }) {
   return <figure className={s.productImage}>
     <ZoomableImage src={src} alt={alt} width={width} height={height} sizes="(max-width: 600px) calc(100vw - 40px), 560px" />
@@ -54,7 +47,6 @@ export function GrowveCaseStudy() {
       <p>This was important because the CRM could look straightforward when viewed screen by screen. Once we followed an actual order through the operation, the complexity became much clearer.</p>
       <p>We started documenting the different journeys and the problems within them.</p>
       <p>That gave us a much better starting point for the redesign.</p>
-      <VisualSpace title="Existing order workflow" description="A simplified version of the existing order journey, with the major stages and problem areas highlighted." />
     </Chapter>
 
     <Chapter id="From one CRM to multiple order journeys" number="03" title="From one CRM to multiple order journeys" className={s.journeys}>
