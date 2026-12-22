@@ -6,19 +6,20 @@ import { ScreenFolders } from "@/components/home/ScreenFolders";
 
 export function Hero() {
   const { hero } = siteConfig;
-  const subheader = hero.subtext
-    .split(/(Growve|\n)/)
-    .map((part, index) => {
+  const formatSubheader = (text: string) =>
+    text.split(/(Growve|\n)/).map((part, index) => {
       if (part === "\n") return <br key={index} />;
       if (part === "Growve") return <strong key={index}>{part}</strong>;
       return part;
     });
+  const subheader = formatSubheader(hero.subtext);
+  const mobileSubheader = formatSubheader(hero.mobileSubtext);
 
   return (
     <section className="home-hero font-sans flex flex-col items-center px-6 pt-24 text-center">
       <div className="mobile-home-intro">
-        <h1>{hero.lines.join(" ")}</h1>
-        <p className="font-normal">{subheader}</p>
+        <h1>{hero.mobileLines.join(" ")}</h1>
+        <p className="font-normal">{mobileSubheader}</p>
         <Link href="/work" className="mobile-projects-button">View Projects <ArrowUpRight size={20} aria-hidden="true" /></Link>
       </div>
       <h1 className="desktop-home-copy max-w-[835px] text-[30px] leading-[1.3] font-medium text-foreground sm:text-[44px] sm:leading-[57.2px]">

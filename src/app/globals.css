@@ -465,7 +465,7 @@ body:has(.site-nav) { padding-bottom: calc(84px + env(safe-area-inset-bottom)); 
   }
 
   .home-hero {
-    padding: 96px 0 80px;
+    padding: 24px 0 80px;
     font-family: var(--font-sans);
     overflow: hidden;
   }
