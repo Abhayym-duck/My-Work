@@ -57,7 +57,7 @@ export function Hero() {
       </section>
       */}
       <div className="home-monitor mt-16 w-full max-w-[1600px] px-6 sm:px-[120px]">
-        <div className="relative aspect-square w-full">
+        <div className="relative aspect-square w-full -translate-y-[7.5%]">
           <Image
             src="/images/hero/sleeping-cat-retro-monitor.png"
             alt="A red retro desktop computer with a sleeping orange cat curled up beside it on the desk"
