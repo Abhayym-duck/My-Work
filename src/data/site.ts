@@ -15,7 +15,7 @@ export const siteConfig = {
   avatar: "/images/hero/potrait.jpg",
   hero: {
     lines: [
-      "Hey, I’m Abhay Maske. A Product Designer who turns complex workflows into clear, scalable products, designs with AI, and ships beyond the canvas.",
+      "I’m Abhay. A Product Designer shaping digital products from idea to launch.",
     ],
     subtext:
       "At Growve, I design across CRM, internal tools, logistics, and e-commerce — turning messy problems into simple, useful experiences.",
