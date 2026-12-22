@@ -26,11 +26,6 @@ export function GrowveCaseStudy() {
         <p>The company already had a CRM, but as the business grew, the system started becoming harder to operate at scale. Different types of orders followed different paths, and the existing workflows were no longer keeping up with the volume and complexity of the operation.</p>
         <p>The challenge was bigger than redesigning a few screens. We needed to understand how the warehouse team actually worked with orders and then build the CRM around those workflows.</p>
       </div>
-      <dl className={s.record}>
-        <div><dt>My role</dt><dd>Product / UI/UX Designer</dd></div>
-        <div><dt>Duration</dt><dd>8 months</dd></div>
-        <div><dt>Team</dt><dd>Design, Development, Warehouse &amp; Stakeholders</dd></div>
-      </dl>
     </header>
 
     <Chapter id="The problem" number="01" title="The problem">

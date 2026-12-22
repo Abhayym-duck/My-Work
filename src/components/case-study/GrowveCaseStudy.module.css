@@ -40,15 +40,6 @@
 }
 .intro { padding-bottom: 0; }
 .introCopy { max-width: 100%; }
-.record {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  margin: 20px 0 12px;
-  padding: 16px 0;
-}
-.record dt { color: #687180; font-size: 12px; }
-.record dd { margin: 5px 0 0; font-size: 14px; }
 .chapter {
   margin-top: 48px;
   padding-top: 32px;
@@ -95,7 +86,6 @@
 @media (max-width: 600px) {
   .page { width: calc(100% - 40px); padding-top: 64px; }
   .chapter { margin-top: 36px; padding-top: 28px; }
-  .record { grid-template-columns: 1fr; gap: 12px; }
   .journeyGrid { grid-template-columns: 1fr; }
   .estimates { grid-template-columns: 1fr; }
   .estimates p { min-height: 0; }
