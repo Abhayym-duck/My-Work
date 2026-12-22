@@ -43,7 +43,6 @@
 
   /* ---- Typography ---- */
   --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, "SFMono-Regular", monospace;
   --font-display: var(--font-sans);
 
   /* Fluid type scale — adjusts smoothly across breakpoints */
@@ -129,7 +128,6 @@
   --color-brand-soft: var(--color-brand-soft);
 
   --font-sans: var(--font-sans);
-  --font-mono: var(--font-mono);
 
   --container-content: var(--container-content);
   --container-narrow: var(--container-narrow);
@@ -189,7 +187,7 @@ body {
 /* ---------- Retro CRT screen (hero project menu) ---------- */
 .crt-screen {
   background: #11110f;
-  font-family: var(--font-mono);
+  font-family: var(--font-sans);
   -webkit-font-smoothing: none;
   text-rendering: optimizeSpeed;
 }
@@ -323,11 +321,6 @@ body {
   .crt-arrow {
     transition: none;
   }
-}
-
-/* JetBrains Mono is reserved for the header and the home page. */
-.font-jb {
-  font-family: var(--font-mono);
 }
 
 /* Independent linear axes reproduce the old DVD screensaver bounce. */

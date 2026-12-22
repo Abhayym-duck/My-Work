@@ -21,7 +21,7 @@ export function TopNav() {
   const pathname = usePathname();
 
   return (
-    <div className="site-nav font-jb fixed inset-x-0 bottom-0 z-(--z-header) flex justify-center px-4">
+    <div className="site-nav font-sans fixed inset-x-0 bottom-0 z-(--z-header) flex justify-center px-4">
       <nav
         aria-label="Primary"
         className="flex items-center rounded-(--radius-full)"
