@@ -588,7 +588,7 @@ body:has(.site-nav) { padding-bottom: calc(84px + env(safe-area-inset-bottom)); 
   }
 
   .home-monitor {
-    margin-top: 64px;
+    margin-top: 88px;
     padding: 0;
   }
 }
