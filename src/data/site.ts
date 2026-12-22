@@ -14,9 +14,11 @@ export const siteConfig = {
   email: "abhay.uiux@gmail.com",
   avatar: "/images/hero/potrait.jpg",
   hero: {
-    lines: ["Hey, I’m Abhay Maske, a product designer focused on clarity."],
+    lines: [
+      "Hey, I’m Abhay Maske. A Product Designer who turns complex workflows into clear, scalable products, designs with AI, and ships beyond the canvas.",
+    ],
     subtext:
-      "Leading product design at Growve, shaping CRM, internal tools, and e-commerce experiences, turning complex workflows into simple, scalable products.",
+      "At Growve, I design across CRM, internal tools, logistics, and e-commerce — turning messy problems into simple, useful experiences.",
   },
   social: {
     twitter: "https://x.com/example",
