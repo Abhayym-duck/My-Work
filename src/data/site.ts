@@ -18,7 +18,7 @@ export const siteConfig = {
       "I’m Abhay. A Product Designer shaping digital products from idea to launch.",
     ],
     subtext:
-      "At Growve, I design across CRM, internal tools, logistics, and e-commerce — turning messy problems into simple, useful experiences.",
+      "At Growve, I design across CRM, internal tools, logistics, and e-commerce,\nturning messy problems into simple, useful experiences.",
   },
   social: {
     twitter: "https://x.com/example",

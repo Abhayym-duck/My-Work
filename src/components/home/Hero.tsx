@@ -7,10 +7,12 @@ import { ScreenFolders } from "@/components/home/ScreenFolders";
 export function Hero() {
   const { hero } = siteConfig;
   const subheader = hero.subtext
-    .split(/(Growve|shaping CRM, internal tools, and e-commerce experiences)/)
-    .map((part, index) =>
-      index % 2 === 1 ? <strong key={index}>{part}</strong> : part,
-    );
+    .split(/(Growve|\n)/)
+    .map((part, index) => {
+      if (part === "\n") return <br key={index} />;
+      if (part === "Growve") return <strong key={index}>{part}</strong>;
+      return part;
+    });
 
   return (
     <section className="home-hero font-sans flex flex-col items-center px-6 pt-24 text-center">
