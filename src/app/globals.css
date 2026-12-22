@@ -438,7 +438,6 @@ body {
   font-size: 13px;
   font-weight: 600;
   line-height: 1.15;
-  text-shadow: 0 1px 3px rgb(0 0 0 / 75%);
   transition:
     background-color 220ms var(--ease-default),
     box-shadow 220ms var(--ease-default),
@@ -487,7 +486,6 @@ body {
 .site-nav-link:focus-visible { transform: translateY(-1px); }
 .site-nav-link[aria-current="page"] {
   color: #fff;
-  text-shadow: 0 1px 4px rgb(0 0 0 / 52%), 0 0 10px rgb(255 255 255 / 18%);
 }
 
 @media (prefers-reduced-motion: reduce) {
