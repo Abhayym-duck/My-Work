@@ -13,12 +13,12 @@ export function Hero() {
       return part;
     });
   const subheader = formatSubheader(hero.subtext);
-  const mobileSubheader = formatSubheader(hero.mobileSubtext);
+  const mobileSubheader = formatSubheader(hero.subtext.replace("\n", " "));
 
   return (
     <section className="home-hero font-sans flex flex-col items-center px-6 pt-24 text-center">
       <div className="mobile-home-intro">
-        <h1>{hero.mobileLines.join(" ")}</h1>
+        <h1>{hero.lines.join(" ")}</h1>
         <p className="font-normal">{mobileSubheader}</p>
         <Link href="/work" className="mobile-projects-button">View Projects <ArrowUpRight size={20} aria-hidden="true" /></Link>
       </div>

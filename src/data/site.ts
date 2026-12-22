@@ -19,11 +19,6 @@ export const siteConfig = {
     ],
     subtext:
       "Currently at Growve, I design across CRM, internal tools, logistics, and e-commerce,\nturning messy problems into simple, useful experiences.",
-    mobileLines: [
-      "I’m Abhay. A Product Designer shaping digital products end to end.",
-    ],
-    mobileSubtext:
-      "Currently at Growve, designing CRM, internal tools, logistics, and e-commerce experiences.",
   },
   social: {
     twitter: "https://x.com/example",
