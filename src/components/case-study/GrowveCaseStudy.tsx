@@ -81,18 +81,40 @@ export function GrowveCaseStudy() {
       />
     </Chapter>
 
-    <Chapter id="Reassigning an order" number="06" title="Reassigning an order" className={s.reassign}>
-      <p>Reassignment was another important part of the CRM.</p>
-      <p>When an order needed to be moved to another person, team or workflow, the action needed to be clear without making the user lose context about the order they were working on.</p>
-      <p>The redesign focused on keeping the important order information visible while making the reassignment action easier to understand.</p>
+    <Chapter id="Reassigning cancelled orders" number="06" title="Reassigning cancelled orders" className={s.reassign}>
+      <p>One of the more challenging parts of the CRM was handling <strong>cancelled orders</strong>.</p>
+      <p>When an order was cancelled, the inventory would typically either be refunded or moved into <strong>MFN collection</strong> for physical storage. As we worked through this flow with the team, I noticed an opportunity to reduce the amount of inventory sitting in storage.</p>
+      <h3>The opportunity</h3>
+      <p>Instead of treating a cancelled order as the end of its fulfilment journey, I proposed that we explore <strong>reassigning the available inventory to a new order request for the same product</strong>.</p>
+      <p>The idea was simple: if there was already another order waiting for the same item, could we use the available inventory instead of sending it into storage first?</p>
+      <p>We worked through the idea with the team and stakeholders, considering the different fulfilment scenarios and operational constraints.</p>
+      <p>This could help us:</p>
       <div className={s.journeyGrid}>
-        <section><h3>Domestic</h3><p>When a domestic order was already on its way to the Indian hub and got cancelled, the warehouse team needed a clear way to handle what happened next.</p></section>
-        <section><h3>International</h3><p>International orders followed a different path. Orders that had not yet been shipped to India were processed by the US team, with a PO created as part of the process.</p></section>
-        <section><h3>MPN Collection</h3><p>Cancelled orders could also require the team to check whether the product was still available in sellable condition in the warehouse.</p></section>
+        <section><h3>Get products to customers faster</h3><p>Available inventory could move directly towards an existing order instead of going through an additional storage step.</p></section>
+        <section><h3>Reduce unnecessary MFN storage</h3><p>Inventory that could immediately fulfil another order wouldn't need to be moved into physical storage and processed again later.</p></section>
+        <section><h3>Keep inventory moving</h3><p>Reducing the time products spend sitting idle in the warehouse could help minimise unnecessary handling and the risk of inventory becoming outdated, damaged, or harder to sell.</p></section>
       </div>
-      <p>The goal was simple:</p>
-      <p className={s.statement}>Make it clear what is being reassigned, where it is going, and what happens after the action.</p>
+      <h3>Designing the reassignment flow</h3>
+      <p>The challenge was then turning this idea into a workflow that made sense for the warehouse team.</p>
+      <p>The interface needed to make it clear:</p>
+      <ul>
+        <li>Which cancelled order was being reassigned</li>
+        <li>Which product was available</li>
+        <li>Which new order could use that inventory</li>
+        <li>Where the order was being moved</li>
+        <li>What would happen after reassignment</li>
+      </ul>
       <p>Rather than treating reassignment as an isolated action, we designed it as part of the larger order journey.</p>
+      <h3>Different fulfilment scenarios</h3>
+      <p>The flow also had to account for the different ways orders moved through the operation.</p>
+      <div className={s.journeyGrid}>
+        <section><h3>Domestic</h3><p>When a domestic order was cancelled after reaching the Indian hub, the available inventory could potentially be reassigned to another order instead of being moved directly into MFN storage.</p></section>
+        <section><h3>International</h3><p>International orders followed a different workflow. Orders that had not yet been shipped to India were processed by the US team, with a PO created as part of the process.</p></section>
+        <section><h3>MPN Collection</h3><p>When inventory couldn't be reassigned, the product could move into MPN collection so the warehouse team could determine whether it was still available in sellable condition.</p></section>
+      </div>
+      <h3>The outcome</h3>
+      <p>The result was a workflow that treated <strong>cancellation as a transition rather than an endpoint</strong>.</p>
+      <p>By exploring reassignment as an alternative to immediate storage, we were able to design a flow that could reduce unnecessary handling, shorten the path to fulfilment, and keep available inventory moving through the operation.</p>
       <ProductVisual
         src="/images/projects/automation-suite/Order Reassignment.png"
         alt="Growve CRM order reassignment view showing an order list and reassignment controls."
