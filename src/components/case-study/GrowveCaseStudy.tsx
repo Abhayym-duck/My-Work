@@ -116,10 +116,10 @@ export function GrowveCaseStudy() {
       <p>The result was a workflow that treated <strong>cancellation as a transition rather than an endpoint</strong>.</p>
       <p>By exploring reassignment as an alternative to immediate storage, we were able to design a flow that could reduce unnecessary handling, shorten the path to fulfilment, and keep available inventory moving through the operation.</p>
       <ProductVisual
-        src="/images/projects/Growve CRM Internal/Reassignment haha.gif"
+        src="/images/projects/Growve CRM Internal/Reassignmentt best quality.gif"
         alt="Growve CRM order reassignment view showing an order list and reassignment controls."
-        width={643}
-        height={360}
+        width={334}
+        height={188}
       />
     </Chapter>
 
