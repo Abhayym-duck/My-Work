@@ -75,7 +75,7 @@ export const projects: Project[] = [
   },
   {
     slug: "design-editor",
-    title: "Atlantic Ocean {ecommerce website}",
+    title: "Atlantic Basket",
     shortDescription: "Designing a scalable e-commerce experience focused on clean UI, product discovery, and usability.",
     category: "Product Design",
     year: 2025,
@@ -135,7 +135,10 @@ export const projects: Project[] = [
 ];
 
 export function getAllProjects(): Project[] {
-  return projects.filter((project) => project.published !== false);
+  const order = ["automation-suite", "design-editor", "redfox-courier", "onboarding-revamp"];
+  return projects
+    .filter((project) => project.published !== false)
+    .sort((a, b) => order.indexOf(a.slug) - order.indexOf(b.slug));
 }
 
 export function getFeaturedProjects(): Project[] {
