@@ -40,3 +40,12 @@
   .hero img { padding: 12px; }
   .nextTitle { max-width: 150px; }
 }
+
+/* Editorial case-study presentation */
+.page { color: #737373; }
+.intro, .hero, .body, .contact { max-width: 760px; }
+.intro h1 { color: #111; font-size: clamp(32px, 5vw, 48px); font-weight: 500; line-height: 1.12; }
+.body { padding-block: 104px; }
+.body h2, .body h3 { color: #111; font-weight: 500; }
+.body section { border-bottom: 0; padding-bottom: 0; margin-bottom: 104px; }
+.hero > div, .hero > figure { border-radius: 20px; }
