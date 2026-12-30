@@ -1,4 +1,4 @@
-.trigger { display:block; width:100%; padding:0; border:0; background:transparent; cursor:zoom-in; }
+.trigger { display:block; width:100%; padding:0; border:0; border-radius:16px; overflow:hidden; background:transparent; cursor:zoom-in; }
 .trigger img { display:block; width:100%; height:auto; }
 .trigger:focus-visible { outline:2px solid #687180; outline-offset:5px; }
 .dialog { position:fixed; inset:0; margin:0; padding:0; border:0; width:100vw; max-width:none; height:100dvh; max-height:none; background:rgba(12,15,20,.88); color:white; overflow:hidden; }

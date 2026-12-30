@@ -403,12 +403,12 @@ body {
   border: 1px solid rgb(255 255 255 / 82%);
   border-radius: 999px;
   background:
-    linear-gradient(180deg, rgb(255 255 255 / 72%) 0%, rgb(255 255 255 / 30%) 25%, rgb(255 232 236 / 24%) 100%),
-    linear-gradient(110deg, rgb(255 226 232 / 88%), rgb(238 188 199 / 72%) 48%, rgb(205 139 157 / 70%));
+    linear-gradient(180deg, rgb(255 255 255 / 32%) 0%, rgb(255 255 255 / 14%) 45%, rgb(54 65 76 / 28%) 100%),
+    rgb(113 126 140 / 64%);
   box-shadow:
     0 8px 28px rgb(0 0 0 / 25%),
     inset 0 2px 2px rgb(255 255 255 / 90%),
-    inset 0 -3px 5px rgb(137 61 79 / 22%);
+    inset 0 -3px 5px rgb(20 28 36 / 28%);
   -webkit-backdrop-filter: blur(16px) saturate(165%);
   backdrop-filter: blur(16px) saturate(165%);
   pointer-events: auto;
@@ -426,6 +426,7 @@ body {
 
 .site-nav-link {
   position: relative;
+  isolation: isolate;
   z-index: 1;
   flex: 1;
   min-width: 0;
@@ -433,7 +434,7 @@ body {
   gap: 4px;
   padding: 3px 4px;
   border-radius: 999px;
-  color: #573b45;
+  color: rgb(255 255 255 / 90%);
   font-family: var(--font-sans);
   font-size: 13px;
   font-weight: 600;
@@ -447,18 +448,18 @@ body {
 
 .site-nav-active-pill {
   position: absolute;
-  z-index: 0;
+  z-index: -1;
   inset: 0;
   overflow: hidden;
-  border: 1px solid rgb(255 255 255 / 46%);
+  border: 1px solid rgb(255 255 255 / 88%);
   border-radius: inherit;
   background:
-    linear-gradient(145deg, rgb(255 255 255 / 76%), rgb(255 244 246 / 52%) 44%, rgb(255 221 229 / 40%)),
-    rgb(255 235 240 / 54%);
+    linear-gradient(145deg, rgb(255 255 255 / 42%), rgb(255 255 255 / 22%) 46%, rgb(255 255 255 / 12%)),
+    rgb(220 228 236 / 28%);
   box-shadow:
     inset 0 1px 1px rgb(255 255 255 / 78%),
-    inset 0 -2px 4px rgb(137 61 79 / 14%),
-    0 2px 8px rgb(0 0 0 / 10%);
+    inset 0 -2px 4px rgb(20 28 36 / 16%),
+    0 2px 10px rgb(20 28 36 / 16%);
   -webkit-backdrop-filter: blur(12px) saturate(175%);
   backdrop-filter: blur(12px) saturate(175%);
   pointer-events: none;
@@ -480,15 +481,20 @@ body {
 }
 
 .site-nav-icon { color: currentColor; }
-.site-nav-link { color: rgb(87 59 69 / 88%); }
-.site-nav-link:hover { color: #3f2831; }
+.site-nav-link { color: rgb(255 255 255 / 82%); }
+.site-nav-link:hover { color: #fff; }
 .site-nav-link:active { transform: scale(0.96); }
 .site-nav-link:focus-visible { transform: translateY(-1px); }
 .site-nav-link[aria-current="page"] {
-  color: #3f2831;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff;
+  opacity: 1;
+  text-shadow: 0 1px 2px rgb(20 28 36 / 24%);
 }
 .site-nav-link[aria-current="page"] .site-nav-icon {
-  color: #3f2831;
+  color: #ffffff !important;
+  fill: #ffffff;
+  -webkit-text-fill-color: #ffffff;
   opacity: 1;
 }
 
