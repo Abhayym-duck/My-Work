@@ -83,7 +83,7 @@ export const projects: Project[] = [
     tools: [],
     coverImage: {
       src: "/images/projects/banners/atlantic-ocean.png",
-      alt: "Atlantic Ocean e-commerce website overview",
+      alt: "Atlantic Basket e-commerce website overview",
       width: 968,
       height: 560,
     },
@@ -94,7 +94,7 @@ export const projects: Project[] = [
     outcomes: ["A clean, structured and scalable e-commerce UI.", "A consistent shopping experience across product discovery, cart and checkout."],
     metrics: [],
     seo: {
-      title: "Atlantic Ocean - E-commerce Website Case Study",
+      title: "Atlantic Basket - E-commerce Website Case Study",
       description: "Designing a consistent e-commerce experience across product discovery, listings, product details, cart and checkout.",
       keywords: ["e-commerce", "UI/UX design", "visual design", "responsive design"],
       ogImage: "/images/projects/banners/atlantic-ocean.png",

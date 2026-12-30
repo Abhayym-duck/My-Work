@@ -10,7 +10,7 @@ const folders = [
   },
   {
     slug: "design-editor",
-    name: "Atlantic Ocean {ecommerce website}",
+    name: "Atlantic Basket {ecommerce website}",
     role: "Design Tools",
     color: "#9d8cff",
   },
