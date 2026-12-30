@@ -8,13 +8,13 @@ const folders = [
     role: "Product Design",
     color: "#4fd8a0",
   },
-  { slug: "redfox-courier", name: "RedFox Courier", role: "Logistics", color: "#ff8a3d" },
   {
     slug: "design-editor",
     name: "Atlantic Ocean {ecommerce website}",
     role: "Design Tools",
     color: "#9d8cff",
   },
+  { slug: "redfox-courier", name: "RedFox Courier", role: "Logistics", color: "#ff8a3d" },
   {
     slug: "onboarding-revamp",
     name: "Growve Design System",

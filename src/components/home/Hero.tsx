@@ -40,8 +40,8 @@ export function Hero() {
         <ul className="mobile-projects-track" aria-label="Projects — swipe to explore">
           {[
             { title: "Growve CRM", category: "CRM", image: "growve-crm", href: "/work/automation-suite", icon: PanelsTopLeft },
-            { title: "RedFox Courier", category: "Logistics", image: "redfox", href: "/work/redfox-courier", icon: Truck },
             { title: "Atlantic Ocean", category: "eCommerce", image: "atlantic-ocean", href: "/work/design-editor", icon: ShoppingCart },
+            { title: "RedFox Courier", category: "Logistics", image: "redfox", href: "/work/redfox-courier", icon: Truck },
             { title: "Growve Design System", category: "Design System", image: "growve-design-system", href: "/work/onboarding-revamp", icon: Component },
           ].map(({ title, category, image, href, icon: Icon }) => (
             <li key={title}>
